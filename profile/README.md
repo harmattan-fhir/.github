@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://harmattan.iexotech.com">
+  <a href="https://harmattan-fhir.github.io/harmattan/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harmattan-fhir/harmattan/main/brand/logo/logo-on-dark.svg">
       <img src="https://raw.githubusercontent.com/harmattan-fhir/harmattan/main/brand/logo/logo.svg" alt="Harmattan" height="72">
@@ -13,9 +13,9 @@
 </p>
 
 <p align="center">
-  <a href="https://harmattan.iexotech.com">Learn more</a>
+  <a href="https://harmattan-fhir.github.io/harmattan/">Learn more</a>
   &nbsp; - &nbsp;
-  <a href="https://harmattan.iexotech.com/docs/">Documentation</a>
+  <a href="https://harmattan-fhir.github.io/harmattan/docs/">Documentation</a>
   &nbsp; - &nbsp;
   <a href="https://github.com/harmattan-fhir/harmattan/blob/main/CONTRIBUTING.md">Contribute</a>
 </p>
